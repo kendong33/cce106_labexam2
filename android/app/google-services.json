@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "504839527764",
+    "project_id": "labexam2-dd538",
+    "storage_bucket": "labexam2-dd538.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:504839527764:android:29d910ad054656d5c97cc1",
+        "android_client_info": {
+          "package_name": "com.example.labexam_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCymoGdKfECwT-EE5-1ZK6N_gV_nGIzgeQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
